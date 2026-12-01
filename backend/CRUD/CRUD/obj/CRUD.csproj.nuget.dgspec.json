@@ -1,15 +1,15 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Proyectos\\TP final SO\\backEnd\\CRUD\\CRUD\\CRUD.csproj": {}
+    "D:\\Proyectos\\TP final SO\\backend\\CRUD\\CRUD\\CRUD.csproj": {}
   },
   "projects": {
-    "D:\\Proyectos\\TP final SO\\backEnd\\CRUD\\CRUD\\CRUD.csproj": {
+    "D:\\Proyectos\\TP final SO\\backend\\CRUD\\CRUD\\CRUD.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Proyectos\\TP final SO\\backEnd\\CRUD\\CRUD\\CRUD.csproj",
+        "projectUniqueName": "D:\\Proyectos\\TP final SO\\backend\\CRUD\\CRUD\\CRUD.csproj",
         "projectName": "CRUD",
-        "projectPath": "D:\\Proyectos\\TP final SO\\backEnd\\CRUD\\CRUD\\CRUD.csproj",
+        "projectPath": "D:\\Proyectos\\TP final SO\\backend\\CRUD\\CRUD\\CRUD.csproj",
         "packagesPath": "C:\\Users\\equip\\.nuget\\packages\\",
         "outputPath": "D:\\Proyectos\\TP final SO\\backEnd\\CRUD\\CRUD\\obj\\",
         "projectStyle": "PackageReference",

@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|d:\\proyectos\\tp final so\\backend\\librosapi\\librosapi\\controllers\\libroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|solutionrelative:librosapi\\controllers\\libroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|d:\\proyectos\\tp final so\\backend\\librosapi\\librosapi\\exceptions\\exceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|solutionrelative:librosapi\\exceptions\\exceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|d:\\proyectos\\tp final so\\backend\\librosapi\\librosapi\\exceptions\\idduplicadoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|solutionrelative:librosapi\\exceptions\\idduplicadoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|d:\\proyectos\\tp final so\\backend\\librosapi\\librosapi\\exceptions\\libronoencontradoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|solutionrelative:librosapi\\exceptions\\libronoencontradoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|d:\\proyectos\\tp final so\\backend\\librosapi\\librosapi\\services\\ilibroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|solutionrelative:librosapi\\services\\ilibroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|d:\\proyectos\\tp final so\\backend\\librosapi\\librosapi\\services\\libroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|solutionrelative:librosapi\\services\\libroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|d:\\proyectos\\tp final so\\backend\\librosapi\\librosapi\\data\\librorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|solutionrelative:librosapi\\data\\librorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|d:\\proyectos\\tp final so\\backend\\librosapi\\librosapi\\models\\librodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|solutionrelative:librosapi\\models\\librodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|d:\\proyectos\\tp final so\\backend\\librosapi\\librosapi\\models\\mongosettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD697DBD-D886-8C40-7923-91B89F57D842}|LibrosAPI\\LibrosAPI.csproj|solutionrelative:librosapi\\models\\mongosettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibroNoEncontradoException.cs",
+              "DocumentMoniker": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Exceptions\\LibroNoEncontradoException.cs",
+              "RelativeDocumentMoniker": "LibrosAPI\\Exceptions\\LibroNoEncontradoException.cs",
+              "ToolTip": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Exceptions\\LibroNoEncontradoException.cs",
+              "RelativeToolTip": "LibrosAPI\\Exceptions\\LibroNoEncontradoException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:38:01.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IdDuplicadoException.cs",
+              "DocumentMoniker": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Exceptions\\IdDuplicadoException.cs",
+              "RelativeDocumentMoniker": "LibrosAPI\\Exceptions\\IdDuplicadoException.cs",
+              "ToolTip": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Exceptions\\IdDuplicadoException.cs",
+              "RelativeToolTip": "LibrosAPI\\Exceptions\\IdDuplicadoException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:37:43.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExceptionHandler.cs",
+              "DocumentMoniker": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Exceptions\\ExceptionHandler.cs",
+              "RelativeDocumentMoniker": "LibrosAPI\\Exceptions\\ExceptionHandler.cs",
+              "ToolTip": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Exceptions\\ExceptionHandler.cs",
+              "RelativeToolTip": "LibrosAPI\\Exceptions\\ExceptionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:49:29.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LibrosController.cs",
+              "DocumentMoniker": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Controllers\\LibrosController.cs",
+              "RelativeDocumentMoniker": "LibrosAPI\\Controllers\\LibrosController.cs",
+              "ToolTip": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Controllers\\LibrosController.cs*",
+              "RelativeToolTip": "LibrosAPI\\Controllers\\LibrosController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:32:42.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ILibroService.cs",
+              "DocumentMoniker": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Services\\ILibroService.cs",
+              "RelativeDocumentMoniker": "LibrosAPI\\Services\\ILibroService.cs",
+              "ToolTip": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Services\\ILibroService.cs",
+              "RelativeToolTip": "LibrosAPI\\Services\\ILibroService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:36:51.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LibroService.cs",
+              "DocumentMoniker": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Services\\LibroService.cs",
+              "RelativeDocumentMoniker": "LibrosAPI\\Services\\LibroService.cs",
+              "ToolTip": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Services\\LibroService.cs",
+              "RelativeToolTip": "LibrosAPI\\Services\\LibroService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:37:07.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LibroRepository.cs",
+              "DocumentMoniker": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Data\\LibroRepository.cs",
+              "RelativeDocumentMoniker": "LibrosAPI\\Data\\LibroRepository.cs",
+              "ToolTip": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Data\\LibroRepository.cs",
+              "RelativeToolTip": "LibrosAPI\\Data\\LibroRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T01:24:34.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LibroDTO.cs",
+              "DocumentMoniker": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Models\\LibroDTO.cs",
+              "RelativeDocumentMoniker": "LibrosAPI\\Models\\LibroDTO.cs",
+              "ToolTip": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Models\\LibroDTO.cs",
+              "RelativeToolTip": "LibrosAPI\\Models\\LibroDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T21:36:17.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MongoSettings.cs",
+              "DocumentMoniker": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Models\\MongoSettings.cs",
+              "RelativeDocumentMoniker": "LibrosAPI\\Models\\MongoSettings.cs",
+              "ToolTip": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\Models\\MongoSettings.cs",
+              "RelativeToolTip": "LibrosAPI\\Models\\MongoSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T21:36:38.675Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

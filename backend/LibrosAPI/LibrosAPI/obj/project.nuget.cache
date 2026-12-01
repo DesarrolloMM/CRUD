@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "EtJ54axDI4g=",
+  "success": true,
+  "projectFilePath": "D:\\Proyectos\\TP final SO\\backend\\LibrosAPI\\LibrosAPI\\LibrosAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\equip\\.nuget\\packages\\dnsclient\\1.6.1\\dnsclient.1.6.1.nupkg.sha512",
+    "C:\\Users\\equip\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "C:\\Users\\equip\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",
+    "C:\\Users\\equip\\.nuget\\packages\\mongodb.bson\\3.14.1\\mongodb.bson.3.14.1.nupkg.sha512",
+    "C:\\Users\\equip\\.nuget\\packages\\mongodb.driver\\3.14.1\\mongodb.driver.3.14.1.nupkg.sha512",
+    "C:\\Users\\equip\\.nuget\\packages\\sharpcompress\\0.48.1\\sharpcompress.0.48.1.nupkg.sha512",
+    "C:\\Users\\equip\\.nuget\\packages\\snappier\\1.3.1\\snappier.1.3.1.nupkg.sha512",
+    "C:\\Users\\equip\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
+  ],
+  "logs": []
+}
